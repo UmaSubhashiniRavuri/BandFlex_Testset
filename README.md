@@ -4,7 +4,7 @@ Test sets and model outputs for **BandFlex: A Lightweight Unified Causal Model f
 
 ## 🎧 Interactive Demo
 
-**👉 [BandFlex Demo on Hugging Face Spaces](https://huggingface.co/spaces/UmaSubhashiniRavuri1/BandFLEX-demo)**
+**👉 [BandFlex Demo on Hugging Face Spaces](https://umasubhashiniravuri1-bandflex-demo-expresso.static.hf.space/)**
 
 Listen to and compare results directly in your browser, no download needed:
 
